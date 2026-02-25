@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ecrin-dark: #0d0a0f;
+  --ecrin-purple-900: #2d1b3d;
+  --ecrin-purple-600: #7c52b8;
+  --ecrin-gold: #d4af37;
+  --ecrin-safe: #c41e3a;
+
+  /* Variables pour composants UI (login, shadcn-style) */
+  --color-bg: #101214;
+  --color-surface: #161a1d;
+  --color-muted-surface: #1d2125;
+  --color-border: #2c333a;
+  --color-text-secondary: #596773;
+  --color-text-primary: #c7d1db;
+  --color-heading: #dee4ea;
+  --color-bg-2: #c7d1db;
+  --color-text-primary-rgb: 199, 209, 219;
+  --spacing-6: 1.5rem;
+  --rounded-lg: 0.5rem;
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+}
+
+.dark {
+  --color-bg: #101214;
+  --color-surface: #161a1d;
+  --color-muted-surface: #1d2125;
+  --color-border: #2c333a;
+  --color-text-secondary: #596773;
+  --color-text-primary: #c7d1db;
+  --color-heading: #dee4ea;
+  --color-bg-2: #c7d1db;
+  --color-text-primary-rgb: 199, 209, 219;
+}
+
+body {
+  background: var(--ecrin-dark);
+  color: #e8e0f0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Zones tactiles minimales 44px (iOS/Android) */
+@media (pointer: coarse) {
+  button:not([aria-hidden="true"]),
+  a[href],
+  [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Scrollbar discrète */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(45, 27, 61, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ecrin-purple-600);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ecrin-gold);
+}
